@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+:computer: Software Engineer - In Process
+:pencil: Creator of experiences.
+:eyeglasses: Geek
+
+## Contact Methods
+
+![Website] ()
+
 <!--
 **Nishix03/Nishix03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
