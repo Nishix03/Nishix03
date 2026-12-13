@@ -1,19 +1,23 @@
-!-- README del perfil de GitHub de Iván Rodas (Nishix03). Va en el repo Nishix03/Nishix03 -->
+<!-- README del perfil de GitHub de Iván Rodas (Nishix03). Va en el repo Nishix03/Nishix03 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,100:3b82f6&text=Iv%C3%A1n%20Rodas&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Nishix%20%C2%B7%20webs%2C%20automatizaciones%20y%20asistentes%20con%20IA&descAlignY=58&descSize=16&animation=fadeIn" alt="Iván Rodas · Nishix" width="100%" />
-
-<a href="https://nishix.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%C2%B7+USAT;Creo+experiencias+digitales+a+medida;1er+puesto+en+futurX+2026;Webs+%2B+automatizaciones+%2B+IA+para+negocios" alt="Creo experiencias digitales a medida" /></a>
+<a href="https://nishix.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header-dark.svg" alt="Iván Rodas · Estudiante de Ingeniería de Sistemas en la USAT · Creo experiencias digitales a medida: webs, automatizaciones y asistentes con IA" width="100%" />
+  </picture>
+</a>
 
 <p>
-  <a href="https://nishix.dev"><img src="https://img.shields.io/badge/Portafolio-nishix.dev-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://nishix.dev"><img src="https://img.shields.io/badge/Portafolio-nishix.dev-07110c?style=for-the-badge&logo=googlechrome&logoColor=3cf78a" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/iv%C3%A1n-rodas-18b3503a1/"><img src="https://img.shields.io/badge/LinkedIn-Iv%C3%A1n%20Rodas-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/nishix.dev/"><img src="https://img.shields.io/badge/Instagram-@nishix.dev-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://platzi.com/p/ivannishix/"><img src="https://img.shields.io/badge/Platzi-21%20cursos-98ca3f?style=for-the-badge&logo=platzi&logoColor=white" alt="Platzi" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Nishix03&label=Visitas&color=3b82f6&style=flat-square" alt="Visitas al perfil" />
+<img src="https://komarev.com/ghpvc/?username=Nishix03&label=Visitas&color=3cf78a&style=flat-square" alt="Visitas al perfil" />
 
 </div>
 
@@ -23,23 +27,23 @@
 
 Estudio **Ingeniería de Sistemas** en la **USAT** (Chiclayo, Perú). Empecé con apps de escritorio en Java Swing y hoy construyo soluciones web completas: la interfaz, el backend y las automatizaciones que las conectan. Con mi marca **[Nishix](https://nishix.dev)** hago webs, automatizaciones y asistentes con IA para negocios locales.
 
-- 🏆 **1er puesto en futurX 2026** con **LeeContigo IA**, un tutor de lectura con IA (más de 500 participantes de 9 países).
+- 🏆 **1er puesto en futurX 2026** con **[LeeContigo IA](https://lee-contigo-ia-tau.vercel.app)**, un tutor de lectura con IA (más de 500 participantes de 9 países).
 - 🌾 Presenté **Rastragua** en el **Kirothon 2026**: prioriza inspecciones agrícolas después de las lluvias.
-- 🌱 Aprendo **backend con Spring Boot** y llevo **GastroClinic** a producción.
+- 🌱 Aprendo **backend con Spring Boot** y sigo mejorando **[Gastro Clinic JR](https://gastroclinicjr.com)**, que ya está en línea.
 - 🤝 Abierto a **prácticas pre profesionales** y a colaborar en proyectos web.
 
 ## 🚀 Proyectos destacados
 
 <p align="center">
   <a href="https://github.com/Nishix03/prototipos-web-chiclayo"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=prototipos-web-chiclayo&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es&description_lines_count=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=prototipos-web-chiclayo&hide_border=true&bg_color=ffffff&title_color=1d4ed8&icon_color=1d4ed8&text_color=1f2328&locale=es&description_lines_count=2" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=prototipos-web-chiclayo&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es&description_lines_count=2" alt="prototipos-web-chiclayo" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=prototipos-web-chiclayo&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es&description_lines_count=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=prototipos-web-chiclayo&hide_border=true&bg_color=ffffff&title_color=0a7a40&icon_color=0a7a40&text_color=1f2328&locale=es&description_lines_count=2" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=prototipos-web-chiclayo&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es&description_lines_count=2" alt="prototipos-web-chiclayo" />
 </picture></a>
   <a href="https://github.com/Nishix03/rastragua-kirothon"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=rastragua-kirothon&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es&description_lines_count=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=rastragua-kirothon&hide_border=true&bg_color=ffffff&title_color=1d4ed8&icon_color=1d4ed8&text_color=1f2328&locale=es&description_lines_count=2" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=rastragua-kirothon&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es&description_lines_count=2" alt="rastragua-kirothon" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=rastragua-kirothon&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es&description_lines_count=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=rastragua-kirothon&hide_border=true&bg_color=ffffff&title_color=0a7a40&icon_color=0a7a40&text_color=1f2328&locale=es&description_lines_count=2" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Nishix03&repo=rastragua-kirothon&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es&description_lines_count=2" alt="rastragua-kirothon" />
 </picture></a>
 </p>
 
@@ -47,8 +51,8 @@ Estudio **Ingeniería de Sistemas** en la **USAT** (Chiclayo, Perú). Empecé co
 | :-: | --- | --- | --- |
 | 🏪 | **[Prototipos web](https://github.com/Nishix03/prototipos-web-chiclayo)** · [demo](https://nishix.dev/prototipos/) | 6 webs por rubro (restaurante, spa, barbería, veterinaria, clínica dental y gimnasio) sobre un mismo núcleo; cada negocio se configura con un archivo. Auditadas con Axe y Lighthouse. | Vite · JavaScript · Playwright |
 | 🌾 | **[Rastragua](https://github.com/Nishix03/rastragua-kirothon)** | MVP del Kirothon 2026 para decidir qué parcelas inspeccionar primero después de las lluvias. | TypeScript |
-| 📚 | **LeeContigo IA** 🏆 | Tutor de lectura con IA. Hice los puntos y niveles, los sonidos y las pruebas end-to-end. | Playwright · equipo |
-| 🩺 | **GastroClinic** | Web para gestionar una clínica. La primera versión está en línea; el panel y la agenda aún son demo, con datos ficticios. | Astro · React · TypeScript · Tailwind · GSAP |
+| 📚 | **[LeeContigo IA](https://lee-contigo-ia-tau.vercel.app)** 🏆 | Tutor de lectura con IA para niños: cuentos por nivel, crear cuentos propios y un modo para leer acompañados, con puntos y niveles de lector. Ganó el 1er puesto en futurX 2026. Hice los puntos y niveles, los sonidos y las pruebas end-to-end. | Playwright · equipo |
+| 🩺 | **[Gastro Clinic JR](https://gastroclinicjr.com)** | Web de un consultorio de gastroenterología en Chiclayo: servicios por zona del cuerpo y citas de 20 minutos que se piden por WhatsApp. Ya está en línea; el panel y la agenda internos aún son demo. | Astro · React · TypeScript · Tailwind · GSAP |
 | 🤖 | **Nishix Asistente** *(en construcción)* | Asistente de WhatsApp para negocios pequeños: responde dudas, entiende notas de voz y guarda pedidos. | n8n · WhatsApp Cloud API · Supabase |
 
 ## 🛠️ Con qué trabajo
@@ -139,26 +143,26 @@ Estudio **Ingeniería de Sistemas** en la **USAT** (Chiclayo, Perú). Empecé co
 
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nishix03&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Nishix03&show_icons=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=1d4ed8&icon_color=1d4ed8&text_color=1f2328&locale=es" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nishix03&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es" alt="Estadísticas de GitHub" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nishix03&show_icons=true&count_private=true&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Nishix03&show_icons=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=0a7a40&icon_color=0a7a40&text_color=1f2328&locale=es" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nishix03&show_icons=true&count_private=true&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es" alt="Estadísticas de GitHub" />
 </picture>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishix03&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishix03&layout=compact&hide_border=true&bg_color=ffffff&title_color=1d4ed8&icon_color=1d4ed8&text_color=1f2328&locale=es" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishix03&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e6edf3&locale=es" alt="Lenguajes más usados" />
-</picture>
-  <br />
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Nishix03&hide_border=true&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6&sideLabels=e6edf3&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&locale=es" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Nishix03&hide_border=true&background=ffffff&ring=1d4ed8&fire=1d4ed8&currStreakLabel=1d4ed8&sideLabels=1f2328&dates=57606a&currStreakNum=1f2328&sideNums=1f2328&locale=es" />
-  <img src="https://streak-stats.demolab.com?user=Nishix03&hide_border=true&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6&sideLabels=e6edf3&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&locale=es" alt="Racha de contribuciones" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishix03&layout=compact&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishix03&layout=compact&hide_border=true&bg_color=ffffff&title_color=0a7a40&icon_color=0a7a40&text_color=1f2328&locale=es" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishix03&layout=compact&hide_border=true&bg_color=07110c&title_color=3cf78a&icon_color=3cf78a&text_color=ecf9f2&locale=es" alt="Lenguajes más usados" />
 </picture>
   <br />
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Nishix03&bg_color=0d1117&color=e6edf3&line=3b82f6&point=ffffff&area=true&area_color=3b82f6&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Nishix03&bg_color=ffffff&color=1f2328&line=1d4ed8&point=1d4ed8&area=true&area_color=1d4ed8&hide_border=true" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nishix03&bg_color=0d1117&color=e6edf3&line=3b82f6&point=ffffff&area=true&area_color=3b82f6&hide_border=true" alt="Gráfico de actividad" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Nishix03&hide_border=true&background=07110c&ring=3cf78a&fire=3cf78a&currStreakLabel=3cf78a&sideLabels=ecf9f2&dates=8b949e&currStreakNum=ecf9f2&sideNums=ecf9f2&locale=es" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Nishix03&hide_border=true&background=ffffff&ring=0a7a40&fire=0a7a40&currStreakLabel=0a7a40&sideLabels=1f2328&dates=57606a&currStreakNum=1f2328&sideNums=1f2328&locale=es" />
+  <img src="https://streak-stats.demolab.com?user=Nishix03&hide_border=true&background=07110c&ring=3cf78a&fire=3cf78a&currStreakLabel=3cf78a&sideLabels=ecf9f2&dates=8b949e&currStreakNum=ecf9f2&sideNums=ecf9f2&locale=es" alt="Racha de contribuciones" />
+</picture>
+  <br />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Nishix03&bg_color=07110c&color=ecf9f2&line=3cf78a&point=ffffff&area=true&area_color=3cf78a&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Nishix03&bg_color=ffffff&color=1f2328&line=0a7a40&point=0a7a40&area=true&area_color=0a7a40&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nishix03&bg_color=07110c&color=ecf9f2&line=3cf78a&point=ffffff&area=true&area_color=3cf78a&hide_border=true" alt="Gráfico de actividad" />
 </picture>
   <br />
   <sub>Los lenguajes solo cuentan mi código público; no miden cuánto domino cada uno.</sub>
@@ -184,4 +188,14 @@ I'm Iván, a Systems Engineering student at USAT (Chiclayo, Peru). Through my br
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0d1117,100:3b82f6" width="100%" alt="" />
+<div align="center">
+
+<a href="https://nishix.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img src="assets/footer-dark.svg" alt="Gracias por pasar · nishix.dev" width="100%" />
+  </picture>
+</a>
+
+</div>
